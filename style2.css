@@ -1,0 +1,115 @@
+/* work page css */
+
+
+:root{
+    --text-color:#1a1a1a;
+    --background-color:#eeeff1;
+    --card-color:#ffffff;
+    --shadow-color:rgba(0,0,0,0.1);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background-color:var(--background-color);
+    color:var(--text-color);
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 20px;
+    min-height:80px;
+    width:100%;
+    background-color:rgb(139, 157, 189);
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    color:var(--text-color);
+    flex-wrap:wrap;
+}
+
+nav a{
+    text-decoration:none;
+    color:var(--text-color);
+}
+
+nav .right a{
+    font-size :18px;
+    font-weight:500;
+}
+
+nav .right{
+    display:flex;
+    align-items:center;
+    height:50px;
+    border:3px solid var(--text-color);
+    padding:8px 15px;
+    border-radius:5px;
+}
+nav .left h2{
+    font-size:30px;
+    font-weight:500;
+}
+
+/* Work Section */
+
+.work-section{
+    padding:50px;
+}
+
+.work-content img{
+    height: 250px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 10px 10px rgb(139, 157, 189);
+}
+.work-section .work-card{
+    display:flex;
+    flex-direction:column;
+    margin-bottom: 50px;
+    justify-content: center;
+    align-items: center;
+}
+.work-content{
+    display:flex;
+   flex-direction:row;
+  gap:20px;
+    align-items:center;
+}
+
+
+@media(max-width:768px){
+    
+    .work-content{
+        flex-direction:column;
+    }
+
+    .work-section .work-card .work-content img{
+        height: 400px;
+        width: 500px;
+    }
+
+    
+    
+}
+
+@media(max-width:506px){
+
+    nav{
+        padding:10px;
+        flex-direction:column;
+        gap:10px;
+    }
+
+}
