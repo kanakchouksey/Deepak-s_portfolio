@@ -97,7 +97,8 @@ nav .left h2{
 
     .work-section .work-card .work-content img{
         height: 400px;
-        width: 500px;
+      width:100%;
+max-width:400px;
     }
 
     
